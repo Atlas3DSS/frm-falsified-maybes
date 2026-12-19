@@ -1,3 +1,5 @@
+> **Canonical repository:** This repository is merged into [Atlas3DSS/atlas-falsification-ledger](https://github.com/Atlas3DSS/atlas-falsification-ledger) at `registries/frm-falsified-maybes/` (source commit `f4c10d14ccef`). New content and links belong there. This repository stays online for existing links.
+
 # FRM Falsified-Maybes Registry (Thin Links-Only Index)
 
 > **Credit First:** First and foremost, we thank **Vivien Cheng** (Stanford Hazy Research) — whose public post on X/Twitter announcing *Plato's Key* sparked this entire line of investigation — together with co-authors **Jerry Liu, Morris Yau, and Chris Ré** (Cheng, Liu, Yau, & Ré, 2026) and `areu01or00/qwen-tts-neuron-mapping` (2026).
