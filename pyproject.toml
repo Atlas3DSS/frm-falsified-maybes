@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frm-falsified-maybes"
+version = "0.1.0"
+description = "Thin links-only registry and pure-stdlib verifier for FRM Falsified-Maybes."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Atlas3DSS" },
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Atlas3DSS/frm-falsified-maybes"
+Canonical = "https://github.com/Atlas3DSS/atlas-falsification-ledger"
+
+[project.scripts]
+verify-frm-registry = "verify_registry:main"
+
+[tool.setuptools]
+py-modules = ["verify_registry"]
