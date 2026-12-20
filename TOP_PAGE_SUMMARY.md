@@ -24,7 +24,7 @@
 
 ### Categories
 
-- **Zero-Dependency Verification:** Stdlib checks enforce Apache-2.0 `LICENSE`, zero subdirectories, zero structural leaks, and `SHA256SUMS.txt` parity.
+- **Zero-Dependency Verification:** Stdlib checks enforce the `LicenseRef-Apache-2.0-WITH-MITNC-1.0` `LICENSE`, zero subdirectories, zero structural leaks, and `SHA256SUMS.txt` parity.
 
 ### Facts
 
