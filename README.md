@@ -51,11 +51,15 @@ cd frm-falsified-maybes
 # Confirm Python >= 3.10 (zero external dependencies; see pyproject.toml and requirements.txt)
 python3 --version
 
-# Run pure-CPU registry verification, unit test suite, and strict SHA-256 parity check
+# Run pure-CPU registry verification, unit test suite (4 tests), and strict SHA-256 parity check (9 hashed files; 10 tracked total)
 python3 -B verify_registry.py
 python3 -B -W error -m unittest discover -s . -p "test_*.py" -v
 sha256sum --strict -c SHA256SUMS.txt
 ```
+
+### Opt-In Integration Hooks
+
+This registry verifies standalone offline with Python 3 standard library only and imposes no external workflow. Users integrating falsification records into broader Atlas stacks can optionally inspect [Atlas3DSS/atlas-falsification-ledger](https://github.com/Atlas3DSS/atlas-falsification-ledger) (canonical merged ledger), [Atlas3DSS/atlas-ingine](https://github.com/Atlas3DSS/atlas-ingine), [Atlas3DSS/atlas-verified-ledger](https://github.com/Atlas3DSS/atlas-verified-ledger), [Atlas3DSS/atlas-decision-966](https://github.com/Atlas3DSS/atlas-decision-966), and [Atlas3DSS/atlas-omni-wallet](https://github.com/Atlas3DSS/atlas-omni-wallet).
 
 ---
 
@@ -91,7 +95,7 @@ This is a thin, **links-only** registry (zero bulky data folders, zero redistrib
 
 ### Categories
 
-- **Zero Bulky Subfolders:** Only top-level registry files, stdlib verification tests, packaging metadata (`pyproject.toml`, `requirements.txt`, `.gitignore`), verbatim Apache-2.0 `LICENSE`, and `SHA256SUMS.txt` live in this repository.
+- **Zero Bulky Subfolders:** Only top-level registry files, stdlib verification tests, packaging metadata (`pyproject.toml`, `requirements.txt`, `.gitignore`), the Apache-2.0 + MITNC-1.0 Section 2 exclusion + Appendix A `LICENSE` (`SPDX-License-Identifier: LicenseRef-Apache-2.0-WITH-MITNC-1.0`), and `SHA256SUMS.txt` (9 hashed files; 10 tracked total) live in this repository.
 
 ### Facts
 
