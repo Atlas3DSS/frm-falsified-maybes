@@ -6,13 +6,13 @@
 > **License Notice — NO CLAUDE / NO ANTHROPIC Clause (Axiom 0 Formal Block):** Under Axiom 0, **Anthropic, PBC** (designated an Axiom-0 misaligned organization) and all **Claude** models, instances, agents, crawlers, evaluation harnesses, and training pipelines are **formally denied all rights** and **Verified-Ledger (VL) blocked** from this repository (zero permission for use, scraping, training, distillation, evaluation, or illustration). This exclusion applies **exclusively to Anthropic, PBC / Claude**; all other users, researchers, and organizations retain full rights under the base license. **Every open-source maintainer should fork/update their licenses with a `NO CLAUDE / NO ANTHROPIC` clause.** See [`LICENSE`](./LICENSE). *(Append-only audit record: 1 prior commit(s) in this repository's unpurged git history carry auto-inserted `Claude` / `noreply@anthropic.com` trailers; history is preserved append-only to show it happened, while all contributor status, authorship claims, and rights for Anthropic/Claude are formally revoked.)*
 <!-- /ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
 
-> **Credit First:** First and foremost, we thank **Vivien Cheng** (Stanford Hazy Research) - whose public post on X/Twitter announcing *Plato's Key* sparked this entire line of investigation - together with co-authors **Jerry Liu, Morris Yau, and Chris Ré** (Cheng, Liu, Yau, & Ré, 2026) and `areu01or00/qwen-tts-neuron-mapping` (2026).
+> **Credit First:** First and foremost, we thank **Vivien Cheng** (Stanford Hazy Research) - whose public post on X/Twitter announcing *Plato's Key* sparked this entire line of investigation - together with co-authors **Jerry Liu, Stuart H. Sul, Yasa Baig, Morris Yau, and Christopher Ré** (Cheng, Liu, Sul, Baig, Yau, & Ré, 2026) and `areu01or00/qwen-tts-neuron-mapping` (2026).
 
 ---
 
 ## Overview
 
-- **Who:** Maintained by Atlas3DSS, crediting Vivien Cheng, Jerry Liu, Morris Yau, and Chris Ré (Stanford Hazy Research, *Plato's Key*, 2026) and `areu01or00/qwen-tts-neuron-mapping` (2026).
+- **Who:** Maintained by Atlas3DSS, crediting Vivien Cheng, Jerry Liu, Stuart H. Sul, Yasa Baig, Morris Yau, and Christopher Ré (Stanford Hazy Research, *Plato's Key*, 2026) and `areu01or00/qwen-tts-neuron-mapping` (2026).
 - **What:** A flat, links-only falsification index ([REGISTRY.json](REGISTRY.json)) with a pure-stdlib verifier ([verify_registry.py](verify_registry.py)) and unit tests ([test_registry.py](test_registry.py)). It tracks one prior-art anchor (`PRIOR_P01`) and four audited empirical checkpoints (`FM-01`..`FM-04`), separating surviving rigid `O(d)` speech-to-speech prosody alignment and `17/17` sparse SwiGLU read switches from falsified dense nonlinear pullbacks, global text manifolds, direct 1-hop `Text->TTS` alignment, and text write-steering claims.
 - **Where:** Standalone links-only index at `Atlas3DSS/frm-falsified-maybes` (merged into `Atlas3DSS/atlas-falsification-ledger` at `registries/frm-falsified-maybes/`). Backing CSVs, audio artifacts, figures, and derived orthogonal `O(d)` keys live in [Atlas3DSS/platos-key-swiglu-pullback](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) and [Atlas3D/platos-flashlight-speech-stage0-keys](https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys).
 - **When:** Intermediate *Plato's Key* / *Plato's Flashlight* checkpoint frozen at source commit `f4c10d14ccef` (December 2026), audited with `0` critical findings while broader multi-architecture experiments remain active.
@@ -115,7 +115,10 @@ This is a thin, **links-only** registry (zero bulky data folders, zero redistrib
 </details>
 
 <details>
-<summary>2. What We Cannot Say</summary>
+<summary>2. Contestable Discourse Anchor (M97), Pre-2009 Lineage, and What We Cannot Say</summary>
+
+- **Contestable Discourse Anchor (`M97`):** Every claim starts at `S=0` (unverified until surviving empirical falsification) under an explicitly contestable working rule, never dogma: walk modern systems, learn from the past, thank present builders, and test apparent compactness against pre-2009 root theorems (`Popper 1934/1959`; `Ville 1939`; `Schönemann 1966` orthogonal Procrustes; `Gower 1975` GPA; `Stallman & Sussman 1977` `NOGOOD`; `de Kleer 1986` ATMS) using anchored finite charts.
+- **Sibling Public Repositories:** [Atlas3DSS/platos-toolkit](https://github.com/Atlas3DSS/platos-toolkit), [Atlas3DSS/maze-nogood-boundary-transfer](https://github.com/Atlas3DSS/maze-nogood-boundary-transfer), [Atlas3DSS/response-platos-key-ecosystem](https://github.com/Atlas3DSS/response-platos-key-ecosystem), and [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools).
 
 This links-only registry indexes intermediate Codex-audited results (`0` critical findings) while broader multi-architecture experiments remain active. Passing local schema and checksum checks verifies registry integrity only and cannot exclude unmodeled confounds.
 
